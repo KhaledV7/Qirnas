@@ -1,10 +1,22 @@
 # Qirnas (قرناس)
 
-**A Cooperative Drone Workflow: GPS-Independent Visual Positioning and Terrain Change Detection**
+[![Bronze Medal – SAIF 2026](https://img.shields.io/badge/SAIF%202026-Bronze%20Medal-CD7F32?style=for-the-badge)](#award)
 
-SAIF 2026 · Khaled Naif Alharbi · Malk Muqbil Albishri
+**A Swarm Drone Workflow for Positioning and Terrain Change Detection in Borders**
+
+SAIF 2026 · Khaled Naif Alharbi · Malk Muqbil Albishri · Qassim University
 
 Hills, valleys and dunes can block a border tower's view of the ground beyond it. Qirnas is a proposed drone swarm that launches from existing towers, shares the survey area among its drones, compares new 3D LiDAR scans with an earlier scan to locate changes, and uses onboard AI on daylight or thermal images to help explain what changed.
+
+## Award
+
+Qirnas won the **Bronze Medal** at **SAIF 2026**, the international Security and Innovation Fair and competition held in Riyadh on 24–26 November 2026. SAIF is organized by the Saudi Ministry of Interior in partnership with Tuwaiq Academy, as part of the Global Security and Technology Summit. This edition brought together 1,200 teams from 55 countries.
+
+![Khaled Alharbi and Malk Albishri with their SAIF 2026 bronze medals at the Qirnas booth](assets/saif-2026-bronze-medal.jpg)
+
+## Poster
+
+[![Qirnas poster presented at SAIF 2026](assets/qirnas-poster.jpg)](assets/qirnas-poster.jpg)
 
 ## Repository contents
 
